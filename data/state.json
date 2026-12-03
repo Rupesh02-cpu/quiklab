@@ -2,27 +2,27 @@
   "components": {
     "website": {
       "raw": "operational",
-      "streak": 235,
+      "streak": 236,
       "status": "operational"
     },
     "pdf": {
       "raw": "operational",
-      "streak": 601,
+      "streak": 602,
       "status": "operational"
     },
     "cdn": {
       "raw": "operational",
-      "streak": 318,
+      "streak": 319,
       "status": "operational"
     },
     "dns": {
       "raw": "operational",
-      "streak": 318,
+      "streak": 319,
       "status": "operational"
     },
     "email": {
       "raw": "operational",
-      "streak": 318,
+      "streak": 319,
       "status": "operational"
     },
     "image": {
@@ -32,72 +32,6 @@
     }
   },
   "recent": [
-    {
-      "at": "2026-12-02T08:31:49.273Z",
-      "mode": "light",
-      "results": {
-        "website": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "home",
-              "level": "ok",
-              "ms": 315
-            },
-            {
-              "name": "pdf-page",
-              "level": "ok",
-              "ms": 194
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 173
-            }
-          ]
-        },
-        "cdn": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "gif-js",
-              "level": "ok",
-              "ms": 57
-            }
-          ]
-        },
-        "dns": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "dns-a",
-              "level": "ok",
-              "ms": 4
-            }
-          ]
-        },
-        "email": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "mx",
-              "level": "ok",
-              "ms": 52
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-03T04:56:02.125Z",
       "mode": "synthetic",
@@ -130,6 +64,72 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-03T10:33:50.253Z",
+      "mode": "light",
+      "results": {
+        "website": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "home",
+              "level": "ok",
+              "ms": 373
+            },
+            {
+              "name": "pdf-page",
+              "level": "ok",
+              "ms": 246
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 203
+            }
+          ]
+        },
+        "cdn": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "gif-js",
+              "level": "ok",
+              "ms": 100
+            }
+          ]
+        },
+        "dns": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "dns-a",
+              "level": "ok",
+              "ms": 65
+            }
+          ]
+        },
+        "email": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "mx",
+              "level": "ok",
+              "ms": 40
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -137,8 +137,8 @@
       "name": "pdf-worker",
       "ok": true,
       "level": "ok",
-      "ms": 173,
-      "detail": "HTTP 200 in 173 ms",
+      "ms": 203,
+      "detail": "HTTP 200 in 203 ms",
       "slowMs": 3000
     }
   },
