@@ -2,27 +2,27 @@
   "components": {
     "website": {
       "raw": "operational",
-      "streak": 268,
+      "streak": 269,
       "status": "operational"
     },
     "pdf": {
       "raw": "operational",
-      "streak": 665,
+      "streak": 666,
       "status": "operational"
     },
     "cdn": {
       "raw": "operational",
-      "streak": 351,
+      "streak": 352,
       "status": "operational"
     },
     "dns": {
       "raw": "operational",
-      "streak": 351,
+      "streak": 352,
       "status": "operational"
     },
     "email": {
       "raw": "operational",
-      "streak": 351,
+      "streak": 352,
       "status": "operational"
     },
     "image": {
@@ -32,72 +32,6 @@
     }
   },
   "recent": [
-    {
-      "at": "2026-12-16T23:23:33.963Z",
-      "mode": "light",
-      "results": {
-        "website": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "home",
-              "level": "ok",
-              "ms": 122
-            },
-            {
-              "name": "pdf-page",
-              "level": "ok",
-              "ms": 150
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 145
-            }
-          ]
-        },
-        "cdn": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "gif-js",
-              "level": "ok",
-              "ms": 44
-            }
-          ]
-        },
-        "dns": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "dns-a",
-              "level": "ok",
-              "ms": 5
-            }
-          ]
-        },
-        "email": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "mx",
-              "level": "ok",
-              "ms": 43
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-17T00:00:03.815Z",
       "mode": "synthetic",
@@ -531,6 +465,77 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-17T23:52:03.215Z",
+      "mode": "light",
+      "results": {
+        "website": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "home",
+              "level": "ok",
+              "ms": 258
+            },
+            {
+              "name": "pdf-page",
+              "level": "ok",
+              "ms": 234
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 316
+            },
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 2189
+            }
+          ]
+        },
+        "cdn": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "gif-js",
+              "level": "ok",
+              "ms": 82
+            }
+          ]
+        },
+        "dns": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "dns-a",
+              "level": "ok",
+              "ms": 29
+            }
+          ]
+        },
+        "email": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "mx",
+              "level": "ok",
+              "ms": 45
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -538,8 +543,8 @@
       "name": "pdf-worker",
       "ok": true,
       "level": "ok",
-      "ms": 347,
-      "detail": "HTTP 200 in 347 ms",
+      "ms": 316,
+      "detail": "HTTP 200 in 316 ms",
       "slowMs": 3000
     }
   },
