@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:01:52.207Z",
+  "updatedAt": "2026-12-18T15:25:20.815Z",
   "overall": "operational",
   "components": [
     {
@@ -7,22 +7,22 @@
       "group": "QuikLab",
       "name": "Website",
       "status": "operational",
-      "responseMs": 297,
-      "lastCheck": "2026-12-18T08:51:43.190Z",
+      "responseMs": 393,
+      "lastCheck": "2026-12-18T15:25:20.815Z",
       "checks": [
         {
           "name": "home",
           "ok": true,
           "level": "ok",
-          "ms": 297,
-          "detail": "HTTP 200 in 297 ms"
+          "ms": 393,
+          "detail": "HTTP 200 in 393 ms"
         },
         {
           "name": "pdf-page",
           "ok": true,
           "level": "ok",
-          "ms": 258,
-          "detail": "HTTP 200 in 258 ms"
+          "ms": 261,
+          "detail": "HTTP 200 in 261 ms"
         }
       ]
     },
@@ -49,21 +49,21 @@
       "name": "PDF toolkit",
       "status": "operational",
       "responseMs": 1814,
-      "lastCheck": "2026-12-18T15:01:52.207Z",
+      "lastCheck": "2026-12-18T15:25:20.815Z",
       "checks": [
+        {
+          "name": "pdf-worker",
+          "ok": true,
+          "level": "ok",
+          "ms": 323,
+          "detail": "HTTP 200 in 323 ms"
+        },
         {
           "name": "pdf-synthetic",
           "ok": true,
           "level": "ok",
           "ms": 1814,
           "detail": "Passed in 1814 ms"
-        },
-        {
-          "name": "pdf-worker",
-          "ok": true,
-          "level": "ok",
-          "ms": 194,
-          "detail": "HTTP 200 in 194 ms"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "group": "Infrastructure",
       "name": "jsDelivr CDN",
       "status": "operational",
-      "responseMs": 69,
-      "lastCheck": "2026-12-18T08:51:43.190Z",
+      "responseMs": 133,
+      "lastCheck": "2026-12-18T15:25:20.815Z",
       "checks": [
         {
           "name": "gif-js",
           "ok": true,
           "level": "ok",
-          "ms": 69,
-          "detail": "HTTP 200 in 69 ms"
+          "ms": 133,
+          "detail": "HTTP 200 in 133 ms"
         }
       ]
     },
@@ -89,15 +89,15 @@
       "group": "Infrastructure",
       "name": "DNS",
       "status": "operational",
-      "responseMs": 18,
-      "lastCheck": "2026-12-18T08:51:43.190Z",
+      "responseMs": 40,
+      "lastCheck": "2026-12-18T15:25:20.815Z",
       "checks": [
         {
           "name": "dns-a",
           "ok": true,
           "level": "ok",
-          "ms": 18,
-          "detail": "A 64.29.17.1, 64.29.17.65"
+          "ms": 40,
+          "detail": "A 216.198.79.1, 64.29.17.1"
         }
       ]
     },
@@ -106,14 +106,14 @@
       "group": "Infrastructure",
       "name": "Email",
       "status": "operational",
-      "responseMs": 23,
-      "lastCheck": "2026-12-18T08:51:43.190Z",
+      "responseMs": 89,
+      "lastCheck": "2026-12-18T15:25:20.815Z",
       "checks": [
         {
           "name": "mx",
           "ok": true,
           "level": "ok",
-          "ms": 23,
+          "ms": 89,
           "detail": "MX mx2.hostinger.com, mx1.hostinger.com"
         }
       ]
