@@ -2,27 +2,27 @@
   "components": {
     "website": {
       "raw": "operational",
-      "streak": 269,
+      "streak": 270,
       "status": "operational"
     },
     "pdf": {
       "raw": "operational",
-      "streak": 667,
+      "streak": 668,
       "status": "operational"
     },
     "cdn": {
       "raw": "operational",
-      "streak": 352,
+      "streak": 353,
       "status": "operational"
     },
     "dns": {
       "raw": "operational",
-      "streak": 352,
+      "streak": 353,
       "status": "operational"
     },
     "email": {
       "raw": "operational",
-      "streak": 352,
+      "streak": 353,
       "status": "operational"
     },
     "image": {
@@ -536,6 +536,77 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-18T02:47:42.456Z",
+      "mode": "light",
+      "results": {
+        "website": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "home",
+              "level": "ok",
+              "ms": 281
+            },
+            {
+              "name": "pdf-page",
+              "level": "ok",
+              "ms": 259
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 335
+            },
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 2114
+            }
+          ]
+        },
+        "cdn": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "gif-js",
+              "level": "ok",
+              "ms": 114
+            }
+          ]
+        },
+        "dns": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "dns-a",
+              "level": "ok",
+              "ms": 24
+            }
+          ]
+        },
+        "email": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "mx",
+              "level": "ok",
+              "ms": 84
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -543,8 +614,8 @@
       "name": "pdf-worker",
       "ok": true,
       "level": "ok",
-      "ms": 316,
-      "detail": "HTTP 200 in 316 ms",
+      "ms": 335,
+      "detail": "HTTP 200 in 335 ms",
       "slowMs": 3000
     }
   },
