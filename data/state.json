@@ -7,7 +7,7 @@
     },
     "pdf": {
       "raw": "operational",
-      "streak": 687,
+      "streak": 688,
       "status": "operational"
     },
     "cdn": {
@@ -27,44 +27,11 @@
     },
     "image": {
       "raw": "operational",
-      "streak": 324,
+      "streak": 325,
       "status": "operational"
     }
   },
   "recent": [
-    {
-      "at": "2026-12-18T23:40:08.654Z",
-      "mode": "synthetic",
-      "results": {
-        "image": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "image-synthetic",
-              "level": "ok",
-              "ms": 1783
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 2045
-            },
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 202
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-19T02:03:18.866Z",
       "mode": "light",
@@ -655,6 +622,39 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-20T01:53:03.305Z",
+      "mode": "synthetic",
+      "results": {
+        "image": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "image-synthetic",
+              "level": "ok",
+              "ms": 1670
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 1745
+            },
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 263
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -669,26 +669,26 @@
   },
   "synthetic": {
     "image": {
-      "at": "2026-12-19T22:59:26.208Z",
+      "at": "2026-12-20T01:53:03.305Z",
       "check": {
         "name": "image-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 1869,
+        "ms": 1670,
         "slowMs": 45000,
-        "detail": "Passed in 1869 ms"
+        "detail": "Passed in 1670 ms"
       },
       "failStreak": 0
     },
     "pdf": {
-      "at": "2026-12-19T22:59:26.208Z",
+      "at": "2026-12-20T01:53:03.305Z",
       "check": {
         "name": "pdf-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 2416,
+        "ms": 1745,
         "slowMs": 45000,
-        "detail": "Passed in 2416 ms"
+        "detail": "Passed in 1745 ms"
       },
       "failStreak": 0
     }
