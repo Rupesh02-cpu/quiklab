@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:53:17.723Z",
+  "updatedAt": "2026-12-22T03:53:46.038Z",
   "overall": "operational",
   "components": [
     {
@@ -31,15 +31,15 @@
       "group": "QuikLab",
       "name": "Image compressor",
       "status": "operational",
-      "responseMs": 1865,
-      "lastCheck": "2026-12-21T22:36:10.275Z",
+      "responseMs": 1812,
+      "lastCheck": "2026-12-22T03:53:46.038Z",
       "checks": [
         {
           "name": "image-synthetic",
           "ok": true,
           "level": "ok",
-          "ms": 1865,
-          "detail": "Passed in 1865 ms"
+          "ms": 1812,
+          "detail": "Passed in 1812 ms"
         }
       ]
     },
@@ -48,9 +48,16 @@
       "group": "QuikLab",
       "name": "PDF toolkit",
       "status": "operational",
-      "responseMs": 245,
-      "lastCheck": "2026-12-22T02:53:17.723Z",
+      "responseMs": 2016,
+      "lastCheck": "2026-12-22T03:53:46.038Z",
       "checks": [
+        {
+          "name": "pdf-synthetic",
+          "ok": true,
+          "level": "ok",
+          "ms": 2016,
+          "detail": "Passed in 2016 ms"
+        },
         {
           "name": "pdf-worker",
           "ok": true,
