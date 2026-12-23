@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:50:56.446Z",
+  "updatedAt": "2026-12-23T05:54:27.424Z",
   "components": {
     "website": [
       {
@@ -1259,7 +1259,7 @@
       },
       {
         "date": "2026-12-23",
-        "checks": 1,
+        "checks": 2,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -3163,13 +3163,6 @@
     ],
     "image": [
       {
-        "date": "2026-09-24",
-        "checks": 1,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-25",
         "checks": 5,
         "failures": 0,
@@ -3788,6 +3781,13 @@
       {
         "date": "2026-12-22",
         "checks": 4,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-23",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
