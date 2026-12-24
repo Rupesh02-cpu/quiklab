@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:45:13.840Z",
+  "updatedAt": "2026-12-24T00:15:54.935Z",
   "components": {
     "website": [
       {
@@ -635,13 +635,6 @@
     ],
     "pdf": [
       {
-        "date": "2026-09-25",
-        "checks": 11,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-26",
         "checks": 13,
         "failures": 0,
@@ -1260,6 +1253,13 @@
       {
         "date": "2026-12-23",
         "checks": 7,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-24",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -3163,13 +3163,6 @@
     ],
     "image": [
       {
-        "date": "2026-09-25",
-        "checks": 5,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-26",
         "checks": 6,
         "failures": 0,
@@ -3788,6 +3781,13 @@
       {
         "date": "2026-12-23",
         "checks": 3,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-24",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
