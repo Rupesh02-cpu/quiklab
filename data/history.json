@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-25T23:56:48.159Z",
+  "updatedAt": "2026-12-26T03:04:16.686Z",
   "components": {
     "website": [
-      {
-        "date": "2026-09-27",
-        "checks": 6,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
       {
         "date": "2026-09-28",
         "checks": 5,
@@ -628,6 +621,13 @@
       {
         "date": "2026-12-25",
         "checks": 5,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -635,13 +635,6 @@
     ],
     "pdf": [
       {
-        "date": "2026-09-27",
-        "checks": 11,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-28",
         "checks": 9,
         "failures": 0,
@@ -1260,6 +1253,13 @@
       {
         "date": "2026-12-25",
         "checks": 10,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -1267,13 +1267,6 @@
     ],
     "cdn": [
       {
-        "date": "2026-09-27",
-        "checks": 6,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-28",
         "checks": 5,
         "failures": 0,
@@ -1892,6 +1885,13 @@
       {
         "date": "2026-12-25",
         "checks": 5,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -1899,13 +1899,6 @@
     ],
     "dns": [
       {
-        "date": "2026-09-27",
-        "checks": 6,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-28",
         "checks": 5,
         "failures": 0,
@@ -2524,6 +2517,13 @@
       {
         "date": "2026-12-25",
         "checks": 5,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
@@ -2531,13 +2531,6 @@
     ],
     "email": [
       {
-        "date": "2026-09-27",
-        "checks": 6,
-        "failures": 0,
-        "worst": "operational",
-        "downMinutes": 0
-      },
-      {
         "date": "2026-09-28",
         "checks": 5,
         "failures": 0,
@@ -3156,6 +3149,13 @@
       {
         "date": "2026-12-25",
         "checks": 5,
+        "failures": 0,
+        "worst": "operational",
+        "downMinutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 1,
         "failures": 0,
         "worst": "operational",
         "downMinutes": 0
