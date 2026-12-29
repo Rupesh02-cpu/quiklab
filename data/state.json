@@ -7,7 +7,7 @@
     },
     "pdf": {
       "raw": "operational",
-      "streak": 763,
+      "streak": 764,
       "status": "operational"
     },
     "cdn": {
@@ -27,110 +27,11 @@
     },
     "image": {
       "raw": "operational",
-      "streak": 360,
+      "streak": 361,
       "status": "operational"
     }
   },
   "recent": [
-    {
-      "at": "2026-12-28T04:57:36.105Z",
-      "mode": "light",
-      "results": {
-        "website": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "home",
-              "level": "ok",
-              "ms": 313
-            },
-            {
-              "name": "pdf-page",
-              "level": "ok",
-              "ms": 237
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 266
-            }
-          ]
-        },
-        "cdn": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "gif-js",
-              "level": "ok",
-              "ms": 97
-            }
-          ]
-        },
-        "dns": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "dns-a",
-              "level": "ok",
-              "ms": 48
-            }
-          ]
-        },
-        "email": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "mx",
-              "level": "ok",
-              "ms": 60
-            }
-          ]
-        }
-      }
-    },
-    {
-      "at": "2026-12-28T08:01:58.289Z",
-      "mode": "synthetic",
-      "results": {
-        "image": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "image-synthetic",
-              "level": "ok",
-              "ms": 1619
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 2080
-            },
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 266
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-28T13:50:52.183Z",
       "mode": "light",
@@ -399,6 +300,39 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-29T10:51:31.569Z",
+      "mode": "synthetic",
+      "results": {
+        "image": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "image-synthetic",
+              "level": "ok",
+              "ms": 1634
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 1821
+            },
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 213
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -413,26 +347,26 @@
   },
   "synthetic": {
     "image": {
-      "at": "2026-12-29T02:22:32.248Z",
+      "at": "2026-12-29T10:51:31.569Z",
       "check": {
         "name": "image-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 6280,
+        "ms": 1634,
         "slowMs": 45000,
-        "detail": "Passed in 6280 ms"
+        "detail": "Passed in 1634 ms"
       },
       "failStreak": 0
     },
     "pdf": {
-      "at": "2026-12-29T02:22:32.248Z",
+      "at": "2026-12-29T10:51:31.569Z",
       "check": {
         "name": "pdf-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 5018,
+        "ms": 1821,
         "slowMs": 45000,
-        "detail": "Passed in 5018 ms"
+        "detail": "Passed in 1821 ms"
       },
       "failStreak": 0
     }
