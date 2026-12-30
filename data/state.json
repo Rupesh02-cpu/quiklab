@@ -7,7 +7,7 @@
     },
     "pdf": {
       "raw": "operational",
-      "streak": 771,
+      "streak": 772,
       "status": "operational"
     },
     "cdn": {
@@ -27,115 +27,11 @@
     },
     "image": {
       "raw": "operational",
-      "streak": 364,
+      "streak": 365,
       "status": "operational"
     }
   },
   "recent": [
-    {
-      "at": "2026-12-29T10:51:31.569Z",
-      "mode": "synthetic",
-      "results": {
-        "image": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "image-synthetic",
-              "level": "ok",
-              "ms": 1634
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 1821
-            },
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 213
-            }
-          ]
-        }
-      }
-    },
-    {
-      "at": "2026-12-29T13:08:55.701Z",
-      "mode": "light",
-      "results": {
-        "website": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "home",
-              "level": "ok",
-              "ms": 414
-            },
-            {
-              "name": "pdf-page",
-              "level": "ok",
-              "ms": 344
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 312
-            },
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 1821
-            }
-          ]
-        },
-        "cdn": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "gif-js",
-              "level": "ok",
-              "ms": 148
-            }
-          ]
-        },
-        "dns": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "dns-a",
-              "level": "ok",
-              "ms": 37
-            }
-          ]
-        },
-        "email": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "mx",
-              "level": "ok",
-              "ms": 247
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-29T18:47:36.690Z",
       "mode": "synthetic",
@@ -447,6 +343,39 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-30T16:01:50.128Z",
+      "mode": "synthetic",
+      "results": {
+        "image": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "image-synthetic",
+              "level": "ok",
+              "ms": 2666
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 1960
+            },
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 122
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -461,26 +390,26 @@
   },
   "synthetic": {
     "image": {
-      "at": "2026-12-30T07:52:28.706Z",
+      "at": "2026-12-30T16:01:50.128Z",
       "check": {
         "name": "image-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 1669,
+        "ms": 2666,
         "slowMs": 45000,
-        "detail": "Passed in 1669 ms"
+        "detail": "Passed in 2666 ms"
       },
       "failStreak": 0
     },
     "pdf": {
-      "at": "2026-12-30T07:52:28.706Z",
+      "at": "2026-12-30T16:01:50.128Z",
       "check": {
         "name": "pdf-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 1970,
+        "ms": 1960,
         "slowMs": 45000,
-        "detail": "Passed in 1970 ms"
+        "detail": "Passed in 1960 ms"
       },
       "failStreak": 0
     }
