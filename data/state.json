@@ -2,27 +2,27 @@
   "components": {
     "website": {
       "raw": "operational",
-      "streak": 327,
+      "streak": 328,
       "status": "operational"
     },
     "pdf": {
       "raw": "operational",
-      "streak": 777,
+      "streak": 778,
       "status": "operational"
     },
     "cdn": {
       "raw": "operational",
-      "streak": 410,
+      "streak": 411,
       "status": "operational"
     },
     "dns": {
       "raw": "operational",
-      "streak": 410,
+      "streak": 411,
       "status": "operational"
     },
     "email": {
       "raw": "operational",
-      "streak": 410,
+      "streak": 411,
       "status": "operational"
     },
     "image": {
@@ -32,110 +32,6 @@
     }
   },
   "recent": [
-    {
-      "at": "2026-12-30T07:52:28.706Z",
-      "mode": "synthetic",
-      "results": {
-        "image": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "image-synthetic",
-              "level": "ok",
-              "ms": 1669
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 1970
-            },
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 230
-            }
-          ]
-        }
-      }
-    },
-    {
-      "at": "2026-12-30T08:36:03.224Z",
-      "mode": "light",
-      "results": {
-        "website": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "home",
-              "level": "ok",
-              "ms": 200
-            },
-            {
-              "name": "pdf-page",
-              "level": "ok",
-              "ms": 143
-            }
-          ]
-        },
-        "pdf": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "pdf-worker",
-              "level": "ok",
-              "ms": 122
-            },
-            {
-              "name": "pdf-synthetic",
-              "level": "ok",
-              "ms": 1970
-            }
-          ]
-        },
-        "cdn": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "gif-js",
-              "level": "ok",
-              "ms": 70
-            }
-          ]
-        },
-        "dns": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "dns-a",
-              "level": "ok",
-              "ms": 14
-            }
-          ]
-        },
-        "email": {
-          "status": "operational",
-          "raw": "operational",
-          "checks": [
-            {
-              "name": "mx",
-              "level": "ok",
-              "ms": 72
-            }
-          ]
-        }
-      }
-    },
     {
       "at": "2026-12-30T16:01:50.128Z",
       "mode": "synthetic",
@@ -447,6 +343,72 @@
           ]
         }
       }
+    },
+    {
+      "at": "2026-12-31T09:52:59.371Z",
+      "mode": "light",
+      "results": {
+        "website": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "home",
+              "level": "ok",
+              "ms": 417
+            },
+            {
+              "name": "pdf-page",
+              "level": "ok",
+              "ms": 338
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 301
+            }
+          ]
+        },
+        "cdn": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "gif-js",
+              "level": "ok",
+              "ms": 135
+            }
+          ]
+        },
+        "dns": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "dns-a",
+              "level": "ok",
+              "ms": 24
+            }
+          ]
+        },
+        "email": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "mx",
+              "level": "ok",
+              "ms": 115
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -454,8 +416,8 @@
       "name": "pdf-worker",
       "ok": true,
       "level": "ok",
-      "ms": 140,
-      "detail": "HTTP 200 in 140 ms",
+      "ms": 301,
+      "detail": "HTTP 200 in 301 ms",
       "slowMs": 3000
     }
   },
