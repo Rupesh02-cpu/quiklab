@@ -7,7 +7,7 @@
     },
     "pdf": {
       "raw": "operational",
-      "streak": 788,
+      "streak": 789,
       "status": "operational"
     },
     "cdn": {
@@ -27,7 +27,7 @@
     },
     "image": {
       "raw": "operational",
-      "streak": 372,
+      "streak": 373,
       "status": "operational"
     }
   },
@@ -404,6 +404,39 @@
           ]
         }
       }
+    },
+    {
+      "at": "2027-01-01T22:45:36.699Z",
+      "mode": "synthetic",
+      "results": {
+        "image": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "image-synthetic",
+              "level": "ok",
+              "ms": 1923
+            }
+          ]
+        },
+        "pdf": {
+          "status": "operational",
+          "raw": "operational",
+          "checks": [
+            {
+              "name": "pdf-synthetic",
+              "level": "ok",
+              "ms": 2455
+            },
+            {
+              "name": "pdf-worker",
+              "level": "ok",
+              "ms": 160
+            }
+          ]
+        }
+      }
     }
   ],
   "light": {
@@ -418,26 +451,26 @@
   },
   "synthetic": {
     "image": {
-      "at": "2027-01-01T16:38:34.356Z",
+      "at": "2027-01-01T22:45:36.699Z",
       "check": {
         "name": "image-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 2188,
+        "ms": 1923,
         "slowMs": 45000,
-        "detail": "Passed in 2188 ms"
+        "detail": "Passed in 1923 ms"
       },
       "failStreak": 0
     },
     "pdf": {
-      "at": "2027-01-01T16:38:34.356Z",
+      "at": "2027-01-01T22:45:36.699Z",
       "check": {
         "name": "pdf-synthetic",
         "ok": true,
         "level": "ok",
-        "ms": 1955,
+        "ms": 2455,
         "slowMs": 45000,
-        "detail": "Passed in 1955 ms"
+        "detail": "Passed in 2455 ms"
       },
       "failStreak": 0
     }
